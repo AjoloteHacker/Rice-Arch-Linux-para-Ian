@@ -1,6 +1,6 @@
 # 🐺 Configuración Silver Wolf — Arch Linux + Hyprland
 
-> **Setup por juegolote, para Ian**  
+> **Setup por juegolote**  
 > *Una configuración personal para Hyprland con estética Silver Wolf.*
 
 ![Arch Linux](https://img.shields.io/badge/OS-Arch_Linux-blue?logo=archlinux&logoColor=white)
