@@ -1,0 +1,123 @@
+/* ===========================
+ *  Global
+ * =========================== */
+window#waybar,
+window#waybar * {
+  min-height: 0;
+  min-width: 0;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 16px;
+  font-weight: 600;
+}
+window#waybar {
+  background-color: transparent;
+  transition-property: background-color;
+  transition-duration: 0.5s;
+}
+/* ===========================
+ *  Módulos genéricos
+ * =========================== */
+#clock,
+#pulseaudio,
+#tray,
+#bluetooth,
+#battery,
+#custom-logo,
+#custom-power,
+#custom-cava,
+#custom-notification,
+#custom-launcher,
+#cpu,
+#temperature,
+#network,
+#memory {
+  padding: 0.3rem 0.6rem;
+  margin: 0.4rem 0.25rem;
+  border-radius: 6px;
+  background-color: rgba(10, 10, 18, 0.85);
+}
+/* ===========================
+ *  Workspaces
+ * =========================== */
+#workspaces button {
+  padding: 0.3rem 0.6rem;
+  margin: 0.4rem 0.25rem;
+  border-radius: 6px;
+  background-color: rgba(10, 10, 18, 0.85);
+  color: #C0C0D0;
+}
+#workspaces button:hover {
+  color: #0A0A12;
+  background-color: #C0C0D0;
+}
+#workspaces button.active {
+  background-color: #0A0A12;
+  color: #4D9EFF;
+}
+#workspaces button.urgent {
+  background-color: #1A0A2E;
+  color: #8B5CF6;
+}
+/* ===========================
+ *  MPRIS
+ * =========================== */
+#mpris {
+  padding: 0.3rem 0.6rem;
+  margin: 0.4rem 0.25rem;
+  border-radius: 6px;
+  background-color: rgba(10, 10, 18, 0.85);
+}
+#mpris.playing { color: #00FF88; }
+#mpris.paused  { color: #6A6A8A; }
+/* ===========================
+ *  Colores por módulo
+ * =========================== */
+#cpu          { color: #00FF88; }
+#temperature  { color: #00FF88; }
+#memory       { color: #8B5CF6; }
+#clock        { color: #00D4FF; }
+#clock.simpleclock { color: #4D9EFF; }
+#pulseaudio   { color: #4D9EFF; }
+#pulseaudio.muted { color: #6A6A8A; }
+#tray         { color: #00FF88; }
+#bluetooth    { color: #4D9EFF; }
+#battery      { color: #00D4FF; }
+#network      { color: #00D4FF; }
+#custom-launcher { color: #4D9EFF; }
+#custom-logo  { color: #4D9EFF; }
+#custom-cava  { color: #00FF88; }
+#custom-power { color: #8B5CF6; }
+/* ===========================
+ *  Temperatura crítica
+ * =========================== */
+#temperature.critical {
+  color: #FF4D6A;
+}
+/* ===========================
+ *  Battery
+ * =========================== */
+#battery.warning  { color: #FFB347; }
+#battery.critical {
+  color: #FF4D6A;
+  animation: blink 1s linear infinite;
+}
+@keyframes blink {
+  to { opacity: 0.3; }
+}
+/* ===========================
+ *  Divers
+ * =========================== */
+#custom-sep {
+  padding: 0;
+  color: #2A2A3E;
+}
+window#waybar.empty #window {
+  background-color: transparent;
+}
+/* ===========================
+ *  Tooltips
+ * =========================== */
+tooltip {
+  background-color: #0A0A12;
+  border: 2px solid #4D9EFF;
+}
